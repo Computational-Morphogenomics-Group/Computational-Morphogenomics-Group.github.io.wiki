@@ -7,7 +7,7 @@
 
 
 ## Cluster
-* link1
+* [Connecting](https://github.com/Computational-Morphogenomics-Group/Computational-Morphogenomics-Group.github.io/wiki/Cluster-%E2%80%90-Connecting)
 * link2
 
 
