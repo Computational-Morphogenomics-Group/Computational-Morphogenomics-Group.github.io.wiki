@@ -22,7 +22,7 @@ echo 'I am a job, beep boop'           # This is the job body, whatever you want
 
 * The header part specifies metadata / resources for the job, while the body runs whatever code you put into it.
 
-* You should paste the code block into a text file, such as `job.sh`. Afterwards, you can submit it with `sbatch job.sh`.  
+* You should paste the code block into a text file, modify the necessary fields and save it with a name like `job.sh`. Afterwards, you can submit it with `sbatch job.sh`.  
 
 
 # Extras
