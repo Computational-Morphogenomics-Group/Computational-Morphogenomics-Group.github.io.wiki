@@ -22,10 +22,13 @@ echo 'I am a job, beep boop'           # This is the job body, whatever you want
 
 * The header part specifies metadata / resources for the job, while the body runs whatever code you put into it.
 
+* You should paste the code block into a text file, such as `job.sh`. Afterwards, you can submit it with `sbatch job.sh`.  
+
 
 # Extras
 
 * Outputs in interactive jobs are printed to the standard output & error streams, which appear on your screen. Since scripts run on the background, these are printed to the log file specified by `--output`.
 * If you need GPUs, add the line `#SBATCH --gres=gpu:1` to your job header. 
+* `sbatch` can pass parameters by index much like running a job script locally.
   
 
