@@ -13,7 +13,7 @@ This can be achieved (usually) in two ways:
 
 2. **Submitting a job script:** Runs the predefined actions you specify. Recommended for parallelizing workflows and jobs you have already tested and want to run without you monitoring them.
 
-* Below is a tutorial for interactive jobs, refer to [this guide](about:blank) (add link here!) for submitting job scripts.
+* Below is a tutorial for interactive jobs, refer to [this guide](https://github.com/Computational-Morphogenomics-Group/Computational-Morphogenomics-Group.github.io/wiki/Jobs-%E2%80%90-Job-Scripts) for submitting job scripts.
 
 
 # Interactive Jobs
