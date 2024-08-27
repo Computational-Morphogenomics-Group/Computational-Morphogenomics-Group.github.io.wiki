@@ -9,7 +9,7 @@
 ## Cluster
 * [Connecting](https://github.com/Computational-Morphogenomics-Group/Computational-Morphogenomics-Group.github.io/wiki/Cluster-%E2%80%90-Connecting)
 * [Getting Started - Jobs](https://github.com/Computational-Morphogenomics-Group/Computational-Morphogenomics-Group.github.io/wiki/Jobs)
-
+* [Job Scripts](https://github.com/Computational-Morphogenomics-Group/Computational-Morphogenomics-Group.github.io/wiki/Jobs-%E2%80%90-Job-Scripts)
 
 ## Other stuff 
 * link1
